@@ -20,7 +20,7 @@
 
 I build systems, not demos. Most of my work is at the intersection of AI agents, automation infrastructure, and web — real problems, production systems, not toy projects.
 
-Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — an open-source Claude skills pack encoding the 8 workflows every agency repeats weekly.
+Currently shipping **[agencykit]([https://github.com/MarcoZorn/agencykit](https://marcozorn.github.io/agencykit))** — an open-source Claude skills pack encoding the 8 workflows every agency repeats weekly.
 
 ---
 
