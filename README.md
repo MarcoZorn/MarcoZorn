@@ -30,25 +30,28 @@ Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — a
 
 **Languages**
 
-[![](https://skillicons.dev/icons?i=python,typescript,javascript,bash&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=py,ts,js,bash&theme=dark" />
 
 **Web**
 
-[![](https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,figma&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,figma&theme=dark" />
 
 **Infra & Tools**
 
-[![](https://skillicons.dev/icons?i=docker,postgres,sqlite,linux,git,github,vscode,neovim&theme=dark)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=docker,postgres,sqlite,linux,arch,git,github,vscode,neovim&theme=dark" />
 
-**AI & Automation**
+**IoT & Hardware**
 
-[![](https://skillicons.dev/icons?i=raspberrypi&theme=dark)](https://skillicons.dev)
-&nbsp;
-![Claude Code](https://img.shields.io/badge/Claude%20Code-CC785C?style=flat-square&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=flat-square&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logoColor=white)
-![LLM APIs](https://img.shields.io/badge/LLM%20APIs-555?style=flat-square&logoColor=white)
+<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" />
+
+**AI & Automation** — no official icons, real tools:
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-CC785C?style=for-the-badge&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM%20APIs-404040?style=for-the-badge&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 
 </div>
 
@@ -77,7 +80,7 @@ Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — a
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=MarcoZorn&show_icons=true&theme=dark&bg_color=0d1117&border_color=FF5C28&title_color=FF5C28&icon_color=FF5C28&text_color=ffffff&count_private=true&hide_border=false"/>
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=MarcoZorn&show_icons=true&theme=dark&bg_color=0d1117&border_color=FF5C28&title_color=FF5C28&icon_color=FF5C28&text_color=ffffff&count_private=true"/>
 <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarcoZorn&layout=compact&theme=dark&bg_color=0d1117&border_color=FF5C28&title_color=FF5C28&text_color=ffffff&langs_count=6"/>
 
 </div>
