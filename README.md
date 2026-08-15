@@ -82,7 +82,7 @@ Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — a
 |---|---|---|
 | [agencykit](https://github.com/MarcoZorn/agencykit) | 9 Claude Agent Skills for agency workflows. MIT, bilingual EN+IT. | 🟢 `npx agencykit install` |
 | [ArnieJS](https://github.com/MarcoZorn/arniejs) | 480+ vanilla JS components. Zero deps. Zero build step. Just copy 3 files. | 🟢 `npx arniejs-cli add <name>` |
-| [lost-island](https://github.com/MarcoZorn/lost-island) | A Dynamic Island for your desktop & phone. Native GTK4 on Linux, plus Windows, macOS & Android. [Live demo](https://marcozorn.github.io/lost-island/). | 🟢 v1.6 |
+| [lost-island](https://github.com/MarcoZorn/lost-island) | A Dynamic Island for your desktop & phone. Native GTK4 on Linux, plus Windows, macOS & Android. [Live demo](https://marcozorn.github.io/lost-island/). | 🟢 v1.6.1 |
 | [Aconite](https://aconite.dev) | AI & software studio | 🟡 Building |
 
 ---
