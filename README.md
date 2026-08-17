@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=130&section=header&text=Marco%20Zorn&fontSize=48&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=AI%20%26%20Automation%20Engineer%20%E2%80%A2%20Rome&descAlignY=62&descSize=15&descColor=cccccc&cache_seconds=86400"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=130&section=header&text=Marco%20Zorn&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20Automation%20Engineer%20%E2%80%A2%20Rome&descAlignY=62&descSize=15&descColor=cccccc"/>
 
 <a href="https://github.com/MarcoZorn/agencykit"><img src="https://img.shields.io/badge/agencykit-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://github.com/MarcoZorn/arniejs"><img src="https://img.shields.io/badge/ArnieJS-2e2010?style=flat-square&logo=github&logoColor=c4622d"/></a>
@@ -8,6 +8,7 @@
 <a href="https://github.com/MarcoZorn/nfc-bro"><img src="https://img.shields.io/badge/NFC%20Bro-0B5FFF?style=flat-square&logo=android&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Rome%2C%20Italy-555?style=flat-square&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=MarcoZorn&color=FF5C28&style=flat-square&label=views"/>
 
 </div>
 
