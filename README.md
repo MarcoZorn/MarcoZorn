@@ -54,12 +54,12 @@ Most recent releases: **[Lost Island](https://github.com/MarcoZorn/lost-island)*
 
 ## Projects
 
-| Project | What it is | Status |
+| Project | What it is | Latest |
 |---|---|---|
-| [agencykit](https://github.com/MarcoZorn/agencykit) | 9 Claude Agent Skills for agency workflows. MIT, bilingual EN+IT. | 🟢 `npx agencykit install` |
-| [ArnieJS](https://github.com/MarcoZorn/arniejs) | 480+ vanilla JS components. Zero deps. Zero build step. Just copy 3 files. | 🟢 `npx arniejs-cli add <name>` |
-| [lost-island](https://github.com/MarcoZorn/lost-island) | A Dynamic Island for your desktop & phone. Native GTK4 on Linux, plus Windows, macOS & Android. [Live demo](https://marcozorn.github.io/lost-island/). | 🟢 v1.6.1 |
-| [NFC Bro](https://github.com/MarcoZorn/nfc-bro) | Fast, low-power NFC toolkit for Android — read, write & emulate tags. Kotlin + Jetpack Compose. | ![release](https://img.shields.io/github/v/release/MarcoZorn/nfc-bro?label=&color=0B5FFF&cache_seconds=3600) |
+| [agencykit](https://github.com/MarcoZorn/agencykit) | 9 Claude Agent Skills for agency workflows (briefs, quotes, reports, approvals). MIT, bilingual EN+IT. `npx agencykit install` | ![npm](https://img.shields.io/npm/v/agencykit?label=npm&color=FF5C28&cache_seconds=3600) |
+| [ArnieJS](https://github.com/MarcoZorn/arniejs) | 480+ vanilla JS components. Zero deps, zero build step. `npx arniejs-cli add <name>` | ![release](https://img.shields.io/github/v/release/MarcoZorn/arniejs?label=&color=c4622d&cache_seconds=3600) |
+| [Lost Island](https://github.com/MarcoZorn/lost-island) | A Dynamic Island for your desktop and phone. Native GTK4 on Linux, plus Windows, macOS and Android. [Live demo](https://marcozorn.github.io/lost-island/). | ![release](https://img.shields.io/github/v/release/MarcoZorn/lost-island?label=&color=FF9F0A&cache_seconds=3600) |
+| [NFC Bro](https://github.com/MarcoZorn/nfc-bro) | Fast, low-power NFC toolkit for Android: read, write and emulate tags. Kotlin + Jetpack Compose. | ![release](https://img.shields.io/github/v/release/MarcoZorn/nfc-bro?label=&color=0B5FFF&cache_seconds=3600) |
 
 ---
 
