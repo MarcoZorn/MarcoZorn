@@ -67,19 +67,13 @@ Most recent releases: **[Lost Island](https://github.com/MarcoZorn/lost-island)*
 
 <div align="center">
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarcoZorn&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarcoZorn&theme=github_dark" />
 
 <br/>
 
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarcoZorn&theme=github_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarcoZorn&theme=github_dark" />
 &nbsp;
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarcoZorn&theme=github_dark" />
-
-<br/>
-
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=MarcoZorn&theme=github_dark" />
-&nbsp;
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MarcoZorn&theme=github_dark&utcOffset=1" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarcoZorn&theme=github_dark" />
 
 </div>
 
