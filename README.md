@@ -25,7 +25,7 @@ Most recent releases: **[Lost Island](https://github.com/MarcoZorn/lost-island)*
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,bash&theme=dark" />
 
 **Web**
 
@@ -39,13 +39,14 @@ Most recent releases: **[Lost Island](https://github.com/MarcoZorn/lost-island)*
 
 <img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" />
 
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+
 **AI & Automation**
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-CC785C?style=for-the-badge&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 
 </div>
 
