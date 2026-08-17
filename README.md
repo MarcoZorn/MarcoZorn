@@ -1,12 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=130&section=header&text=Marco%20Zorn&fontSize=48&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=AI%20%26%20Automation%20Engineer%20%E2%80%A2%20Builder%20%E2%80%A2%20Rome&descAlignY=62&descSize=15&descColor=cccccc&cache_seconds=86400"/>
-
-<a href="https://github.com/MarcoZorn">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF5C28&center=true&vCenter=true&width=600&lines=Building+systems%2C+not+demos.;AI+%26+Automation+Engineer;Founder+%40+Aconite;agencykit+%E2%80%94+Claude+skills+for+agencies;ArnieJS+%E2%80%94+480%2B+vanilla+JS+components;Lost+Island+%E2%80%94+a+Dynamic+Island+for+your+desktop;NFC+Bro+%E2%80%94+a+better+NFC+Tools+for+Android;Running+Arch+Linux.&cache_seconds=86400" alt="Typing SVG" />
-</a>
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=130&section=header&text=Marco%20Zorn&fontSize=48&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=AI%20%26%20Automation%20Engineer%20%E2%80%A2%20Rome&descAlignY=62&descSize=15&descColor=cccccc&cache_seconds=86400"/>
 
 <a href="https://github.com/MarcoZorn/agencykit"><img src="https://img.shields.io/badge/agencykit-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://github.com/MarcoZorn/arniejs"><img src="https://img.shields.io/badge/ArnieJS-2e2010?style=flat-square&logo=github&logoColor=c4622d"/></a>
@@ -14,7 +8,6 @@
 <a href="https://github.com/MarcoZorn/nfc-bro"><img src="https://img.shields.io/badge/NFC%20Bro-0B5FFF?style=flat-square&logo=android&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Rome%2C%20Italy-555?style=flat-square&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=MarcoZorn&color=FF5C28&style=flat-square&label=views"/>
 
 </div>
 
@@ -88,21 +81,6 @@ Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — a
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MarcoZorn&theme=github_dark&utcOffset=1" />
 
 </div>
-
----
-
-## Currently
-
-```python
-marco = {
-    "building":  ["lost-island", "NFC Bro", "agencykit", "ArnieJS", "AI automation systems", "Aconite"],
-    "stack":     ["Python", "TypeScript", "Claude Code", "Docker", "Vanilla JS"],
-    "side":      ["ESP32 / Raspberry Pi IoT", "local LLM with Ollama"],
-    "os":        "Arch Linux + KDE Plasma",
-    "editor":    "Neovim",
-    "location":  "Rome, Italy",
-}
-```
 
 ---
 
