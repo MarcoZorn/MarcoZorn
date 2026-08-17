@@ -13,9 +13,9 @@
 
 ---
 
-Most of my work is at the intersection of AI agents, automation infrastructure, and web, real problems, production systems, not toy projects.
+I build AI agents, automation infrastructure, and web things from Rome. Lately also computational materials screening: a genetic algorithm hunting for HER catalysts on MXene surfaces, validated in three stages (xTB, MACE, DFT).
 
-Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — an open-source Claude skills pack encoding the 8 workflows every agency repeats weekly — and **[ArnieJS](https://github.com/MarcoZorn/arniejs)** — 480+ vanilla JS components, zero dependencies, grown from scratch.
+Most recent releases: **[Lost Island](https://github.com/MarcoZorn/lost-island)**, a Dynamic Island for desktop and phone, and **[NFC Bro](https://github.com/MarcoZorn/nfc-bro)** v1.0.0 for Android. Also maintaining **[agencykit](https://github.com/MarcoZorn/agencykit)** (9 Claude Agent Skills for agency workflows) and **[ArnieJS](https://github.com/MarcoZorn/arniejs)** (480+ vanilla JS components, zero dependencies).
 
 ---
 
