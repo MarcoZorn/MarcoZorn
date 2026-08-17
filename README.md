@@ -61,28 +61,6 @@ Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — a
 
 ## Projects
 
-<div align="center">
-
-<a href="https://github.com/MarcoZorn/agencykit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarcoZorn&repo=agencykit&theme=dark&bg_color=0d1117&border_color=FF5C28&title_color=FF5C28&icon_color=FF5C28&text_color=ffffff&cache_seconds=86400" />
-</a>
-&nbsp;
-<a href="https://github.com/MarcoZorn/arniejs">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarcoZorn&repo=arniejs&theme=dark&bg_color=0d1117&border_color=c4622d&title_color=c4622d&icon_color=c4622d&text_color=ffffff&cache_seconds=86400" />
-</a>
-&nbsp;
-<a href="https://github.com/MarcoZorn/lost-island">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarcoZorn&repo=lost-island&theme=dark&bg_color=0d1117&border_color=FF9F0A&title_color=FF9F0A&icon_color=FF9F0A&text_color=ffffff&cache_seconds=86400" />
-</a>
-&nbsp;
-<a href="https://github.com/MarcoZorn/nfc-bro">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=MarcoZorn&repo=nfc-bro&theme=dark&bg_color=0d1117&border_color=0B5FFF&title_color=0B5FFF&icon_color=0B5FFF&text_color=ffffff&cache_seconds=86400" />
-</a>
-
-</div>
-
-<br/>
-
 | Project | What it is | Status |
 |---|---|---|
 | [agencykit](https://github.com/MarcoZorn/agencykit) | 9 Claude Agent Skills for agency workflows. MIT, bilingual EN+IT. | 🟢 `npx agencykit install` |
