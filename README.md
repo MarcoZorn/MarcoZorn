@@ -8,7 +8,6 @@
 
 <br/>
 
-<a href="https://aconite.dev"><img src="https://img.shields.io/badge/aconite.dev-FF5C28?style=flat-square&logo=firefoxbrowser&logoColor=white"/></a>
 <a href="https://github.com/MarcoZorn/agencykit"><img src="https://img.shields.io/badge/agencykit-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <a href="https://github.com/MarcoZorn/arniejs"><img src="https://img.shields.io/badge/ArnieJS-2e2010?style=flat-square&logo=github&logoColor=c4622d"/></a>
 <a href="https://github.com/MarcoZorn/lost-island"><img src="https://img.shields.io/badge/lost--island-0C0C0E?style=flat-square&logo=github&logoColor=FF9F0A"/></a>
@@ -67,7 +66,6 @@ Currently shipping **[agencykit](https://github.com/MarcoZorn/agencykit)** — a
 | [ArnieJS](https://github.com/MarcoZorn/arniejs) | 480+ vanilla JS components. Zero deps. Zero build step. Just copy 3 files. | 🟢 `npx arniejs-cli add <name>` |
 | [lost-island](https://github.com/MarcoZorn/lost-island) | A Dynamic Island for your desktop & phone. Native GTK4 on Linux, plus Windows, macOS & Android. [Live demo](https://marcozorn.github.io/lost-island/). | 🟢 v1.6.1 |
 | [NFC Bro](https://github.com/MarcoZorn/nfc-bro) | Fast, low-power NFC toolkit for Android — read, write & emulate tags. Kotlin + Jetpack Compose. | ![release](https://img.shields.io/github/v/release/MarcoZorn/nfc-bro?label=&color=0B5FFF&cache_seconds=3600) |
-| [Aconite](https://aconite.dev) | AI & software studio | 🟡 Building |
 
 ---
 
@@ -107,13 +105,5 @@ marco = {
 ```
 
 ---
-
-<div align="center">
-<a href="https://aconite.dev"><img src="https://img.shields.io/badge/aconite.dev-FF5C28?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/></a>
-&nbsp;
-<a href="https://github.com/MarcoZorn/agencykit"><img src="https://img.shields.io/badge/agencykit-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-&nbsp;
-<a href="https://github.com/MarcoZorn/arniejs"><img src="https://img.shields.io/badge/ArnieJS-2e2010?style=for-the-badge&logo=github&logoColor=c4622d"/></a>
-</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=80&section=footer&cache_seconds=86400"/>
