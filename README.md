@@ -1,83 +1,40 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=130&section=header&text=Marco%20Zorn&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20Automation%20Engineer%20%E2%80%A2%20Rome&descAlignY=62&descSize=15&descColor=cccccc"/>
-
-<a href="https://github.com/MarcoZorn/agencykit"><img src="https://img.shields.io/badge/agencykit-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://github.com/MarcoZorn/arniejs"><img src="https://img.shields.io/badge/ArnieJS-2e2010?style=flat-square&logo=github&logoColor=c4622d"/></a>
-<a href="https://github.com/MarcoZorn/lost-island"><img src="https://img.shields.io/badge/lost--island-0C0C0E?style=flat-square&logo=github&logoColor=FF9F0A"/></a>
-<a href="https://github.com/MarcoZorn/nfc-bro"><img src="https://img.shields.io/badge/NFC%20Bro-0B5FFF?style=flat-square&logo=android&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Rome%2C%20Italy-555?style=flat-square&logo=googlemaps&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=MarcoZorn&color=FF5C28&style=flat-square&label=views"/>
+**Marco Zorn** &nbsp;·&nbsp; AI agents, automation and Linux tooling &nbsp;·&nbsp; Rome
 
 </div>
 
----
+<p align="center">
+  <a href="https://marcozorn.github.io/neat-from-scratch/"><img src="https://raw.githubusercontent.com/MarcoZorn/neat-from-scratch/main/docs/preview.png" width="820" alt="Cars evolving a neural network to drive"/></a>
+</p>
+<p align="center"><sub><a href="https://marcozorn.github.io/neat-from-scratch/">Cars that evolve their own brain, and the brain's own shape. Runs in your browser.</a></sub></p>
 
-I build AI agents, automation infrastructure, and web things from Rome. Lately also computational materials screening: a genetic algorithm hunting for HER catalysts on MXene surfaces, validated in three stages (xTB, MACE, DFT).
+I build things that run locally: agents, automation plumbing, Linux desktop
+tooling, and occasionally simulations of evolution because they are the most
+fun thing a computer does. Lately also computational materials screening, a
+genetic algorithm hunting HER catalysts on MXene surfaces, validated in three
+stages (xTB, MACE, DFT).
 
-Most recent releases: **[Lost Island](https://github.com/MarcoZorn/lost-island)**, a Dynamic Island for desktop and phone, and **[NFC Bro](https://github.com/MarcoZorn/nfc-bro)** v1.0.0 for Android. Also maintaining **[agencykit](https://github.com/MarcoZorn/agencykit)** (9 Claude Agent Skills for agency workflows) and **[ArnieJS](https://github.com/MarcoZorn/arniejs)** (480+ vanilla JS components, zero dependencies).
+### What I am working on
 
----
+| | |
+|---|---|
+| **[Lost Island](https://github.com/MarcoZorn/lost-island)** | The Dynamic Island, rebuilt natively for Linux, Windows, macOS and Android. Music, lyrics, notifications, OSD. GTK4 on Linux. [Live demo](https://marcozorn.github.io/lost-island/) |
+| **[agencykit](https://github.com/MarcoZorn/agencykit)** | Nine Claude Agent Skills for agency workflows: briefs, quotes, approvals, reports. `npx agencykit install` |
+| **[ArnieJS](https://github.com/MarcoZorn/arniejs)** | 480+ vanilla JS components. No dependencies, no build step. [Browse them](https://marcozorn.github.io/arniejs) |
+| **[NFC Bro](https://github.com/MarcoZorn/nfc-bro)** | Fast, low-power NFC toolkit for Android. Read, write, emulate. Kotlin and Compose |
+| **[neat-from-scratch](https://github.com/MarcoZorn/neat-from-scratch)** | NEAT in 600 lines of dependency-free JS, written to be read. Draw your own track |
+| **[primordial](https://github.com/MarcoZorn/primordial)** | Open-ended evolution with no fitness function anywhere in the code |
+| **[awesome-artificial-life](https://github.com/MarcoZorn/awesome-artificial-life)** | Curated ALife: simulators, cellular automata, neuroevolution, quality diversity |
 
-## Stack
+### Tools I reach for
 
-<div align="center">
+Python, TypeScript, Go, Rust, Kotlin. Arch Linux and KDE Plasma. Claude Code and
+local models for the agent work, Docker and Postgres for the rest, ESP32 and
+Raspberry Pi when something has to exist in the physical world.
 
-**Languages**
+<div align="center"><sub>
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,bash&theme=dark" />
+[github.com/MarcoZorn](https://github.com/MarcoZorn) &nbsp;·&nbsp; m@zorn.it
 
-**Web**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,figma&theme=dark" />
-
-**Infra & Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,postgres,sqlite,linux,arch,git,github,vscode,neovim&theme=dark" />
-
-**IoT & Hardware**
-
-<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" />
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-**AI & Automation**
-
-![Claude Code](https://img.shields.io/badge/Claude%20Code-CC785C?style=for-the-badge&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
-
-</div>
-
----
-
-## Projects
-
-| Project | What it is | Latest |
-|---|---|---|
-| [agencykit](https://github.com/MarcoZorn/agencykit) | 9 Claude Agent Skills for agency workflows (briefs, quotes, reports, approvals). MIT, bilingual EN+IT. `npx agencykit install` | ![npm](https://img.shields.io/npm/v/agencykit?label=npm&color=FF5C28&cache_seconds=3600) |
-| [ArnieJS](https://github.com/MarcoZorn/arniejs) | 480+ vanilla JS components. Zero deps, zero build step. `npx arniejs-cli add <name>` | ![release](https://img.shields.io/github/v/release/MarcoZorn/arniejs?label=&color=c4622d&cache_seconds=3600) |
-| [Lost Island](https://github.com/MarcoZorn/lost-island) | A Dynamic Island for your desktop and phone. Native GTK4 on Linux, plus Windows, macOS and Android. [Live demo](https://marcozorn.github.io/lost-island/). | ![release](https://img.shields.io/github/v/release/MarcoZorn/lost-island?label=&color=FF9F0A&cache_seconds=3600) |
-| [NFC Bro](https://github.com/MarcoZorn/nfc-bro) | Fast, low-power NFC toolkit for Android: read, write and emulate tags. Kotlin + Jetpack Compose. | ![release](https://img.shields.io/github/v/release/MarcoZorn/nfc-bro?label=&color=0B5FFF&cache_seconds=3600) |
-
----
-
-## Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarcoZorn&theme=github_dark" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarcoZorn&theme=github_dark" />
-&nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarcoZorn&theme=github_dark" />
-
-</div>
-
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF5C28&height=80&section=footer&cache_seconds=86400"/>
+</sub></div>
