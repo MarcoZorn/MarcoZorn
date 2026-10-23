@@ -5,9 +5,9 @@
 </div>
 
 <p align="center">
-  <a href="https://marcozorn.github.io/neat-from-scratch/"><img src="https://raw.githubusercontent.com/MarcoZorn/neat-from-scratch/main/docs/preview.png" width="820" alt="Cars evolving a neural network to drive"/></a>
+  <a href="https://marcozorn.github.io/gridlock/"><img src="https://raw.githubusercontent.com/MarcoZorn/gridlock/main/docs/gridlock.png" width="820" alt="A browser city where traffic evolves"/></a>
 </p>
-<p align="center"><sub><a href="https://marcozorn.github.io/neat-from-scratch/">Cars that evolve their own brain, and the brain's own shape. Runs in your browser.</a></sub></p>
+<p align="center"><sub><a href="https://marcozorn.github.io/gridlock/">A city where traffic evolves. NEAT drivers, evolved bodies, no traffic laws in the code. Runs in your browser.</a></sub></p>
 
 I build things that run locally: agents, automation plumbing, Linux desktop
 tooling, and occasionally simulations of evolution because they are the most
