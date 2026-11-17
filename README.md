@@ -1,45 +1,40 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/genome-dark.svg">
+  <img src="assets/genome-light.svg" width="100%" alt="A neural network growing new nodes and connections, generation by generation">
+</picture>
 
-**Marco Zorn** &nbsp;·&nbsp; AI agents, automation and Linux tooling &nbsp;·&nbsp; Rome
+<h3 align="center">Marco Zorn</h3>
+<p align="center">Software that evolves, runs on your own machine, or moves something in the real world. Rome.</p>
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://marcozorn.github.io/gridlock/"><img src="assets/gridlock.gif" width="100%" alt="gridlock"></a><br><b><a href="https://github.com/MarcoZorn/gridlock">gridlock</a></b><br><sub>A city where traffic evolves. No traffic laws in the code</sub></td>
+<td width="50%" valign="top"><a href="https://marcozorn.github.io/upright/"><img src="assets/upright.gif" width="100%" alt="upright"></a><br><b><a href="https://github.com/MarcoZorn/upright">upright</a></b><br><sub>A ragdoll that learns to stand, walk and run</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://marcozorn.github.io/lost-island/"><img src="assets/lost-island.jpg" width="100%" alt="Lost Island"></a><br><b><a href="https://github.com/MarcoZorn/lost-island">Lost Island</a></b><br><sub>The Dynamic Island on Linux, Windows, macOS, Android</sub></td>
+<td width="50%" valign="top"><a href="https://marcozorn.github.io/Metronomicon/"><img src="assets/metronomicon.jpg" width="100%" alt="Metronomicon"></a><br><b><a href="https://github.com/MarcoZorn/Metronomicon">Metronomicon</a></b><br><sub>A dungeon crawler where every step lands on the beat</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/MarcoZorn/primordial"><img src="assets/primordial.jpg" width="100%" alt="primordial"></a><br><b><a href="https://github.com/MarcoZorn/primordial">primordial</a></b><br><sub>Open-ended evolution with no fitness function</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/MarcoZorn/parallax-arm"><img src="assets/parallax-arm.jpg" width="100%" alt="parallax-arm"></a><br><b><a href="https://github.com/MarcoZorn/parallax-arm">parallax-arm</a></b><br><sub>Printable 4-axis desk arm with a digital twin</sub></td>
+</tr>
+<tr>
+<td colspan="2" valign="top"><a href="https://github.com/MarcoZorn/FerrumFS"><img src="assets/ferrumfs-now.svg" width="100%" alt="FerrumFS, building now: a copper coil on a desk with magnetic field lines through the wood, and the decoder recovering a file in the terminal"></a><br><b><a href="https://github.com/MarcoZorn/FerrumFS">FerrumFS</a></b><br><sub>A filesystem whose storage is a magnetic field. A coil writes, a magnetometer reads, through a wooden desk</sub></td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://marcozorn.github.io/gridlock/"><img src="https://raw.githubusercontent.com/MarcoZorn/gridlock/main/docs/gridlock.png" width="820" alt="A browser city where traffic evolves"/></a>
-</p>
-<p align="center"><sub><a href="https://marcozorn.github.io/gridlock/">A city where traffic evolves. NEAT drivers, evolved bodies, no traffic laws in the code. Runs in your browser.</a></sub></p>
+#### Software
 
-I build things that run locally: agents, automation plumbing, Linux desktop
-tooling, and occasionally simulations of evolution because they are the most
-fun thing a computer does. Lately also computational materials screening, a
-genetic algorithm hunting HER catalysts on MXene surfaces, validated in three
-stages (xTB, MACE, DFT).
+- **[ADHD Mode](https://github.com/MarcoZorn/adhd-mode)** &nbsp;a brainstorm team of agents for Claude Code, with a blind-jury Idea Court
+- **[agencykit](https://github.com/MarcoZorn/agencykit)** &nbsp;nine Agent Skills for agency work: briefs, quotes, approvals, reports
+- **[verbale](https://github.com/MarcoZorn/verbale)** &nbsp;meeting minutes from local Whisper and your own Ollama model
+- **[NFC Bro](https://github.com/MarcoZorn/nfc-bro)** &nbsp;read, write and emulate NFC tags on Android
+- **[ArnieJS](https://github.com/MarcoZorn/arniejs)** &nbsp;480+ vanilla JS components, no dependencies, no build step
 
-### What I am working on
+#### Experiments
 
-| | |
-|---|---|
-| **[gridlock](https://github.com/MarcoZorn/gridlock)** | A browser city where traffic evolves: NEAT drivers, evolved bodies, an economy with no fitness function. [Play it](https://marcozorn.github.io/gridlock/) |
-| **[ADHD Mode](https://github.com/MarcoZorn/adhd-mode)** | A brainstorm team of agents for Claude Code. Wild ideas, technical breakdown, taste, then a blind-jury Idea Court |
-| **[verbale](https://github.com/MarcoZorn/verbale)** | Meeting notes that never leave your machine. Local Whisper transcription, minutes written by your own Ollama model. [Site](https://marcozorn.github.io/verbale/) |
-| **[parallax-arm](https://github.com/MarcoZorn/parallax-arm)** | 4-axis SG90 desk robot arm. Printable, solder-free, ESP32 with a Three.js digital twin |
-| **[Metronomicon](https://github.com/MarcoZorn/Metronomicon)** | Rhythm dungeon crawler: one tile per beat, every keypress judged against the music. [Play it](https://marcozorn.github.io/Metronomicon/) |
-| **[Lost Island](https://github.com/MarcoZorn/lost-island)** | The Dynamic Island, rebuilt natively for Linux, Windows, macOS and Android. Music, lyrics, notifications, OSD. GTK4 on Linux. [Live demo](https://marcozorn.github.io/lost-island/) |
-| **[agencykit](https://github.com/MarcoZorn/agencykit)** | Nine Claude Agent Skills for agency workflows: briefs, quotes, approvals, reports. `npx agencykit install` |
-| **[ArnieJS](https://github.com/MarcoZorn/arniejs)** | 480+ vanilla JS components. No dependencies, no build step. [Browse them](https://marcozorn.github.io/arniejs) |
-| **[NFC Bro](https://github.com/MarcoZorn/nfc-bro)** | Fast, low-power NFC toolkit for Android. Read, write, emulate. Kotlin and Compose |
-| **[neat-from-scratch](https://github.com/MarcoZorn/neat-from-scratch)** | NEAT in 600 lines of dependency-free JS, written to be read. Draw your own track. Python sibling: [cars](https://github.com/MarcoZorn/cars) |
-| **[primordial](https://github.com/MarcoZorn/primordial)** | Open-ended evolution with no fitness function anywhere in the code |
-| **[awesome-artificial-life](https://github.com/MarcoZorn/awesome-artificial-life)** | Curated ALife: simulators, cellular automata, neuroevolution, quality diversity |
+- **[neat-from-scratch](https://github.com/MarcoZorn/neat-from-scratch)** &nbsp;NEAT in 600 lines of plain JS, written to be read
+- **[awesome-artificial-life](https://github.com/MarcoZorn/awesome-artificial-life)** &nbsp;curated ALife: simulators, cellular automata, neuroevolution
 
-### Tools I reach for
-
-Python, TypeScript, Go, Rust, Kotlin. Arch Linux and KDE Plasma. Claude Code and
-local models for the agent work, Docker and Postgres for the rest, ESP32 and
-Raspberry Pi when something has to exist in the physical world.
-
-<div align="center"><sub>
-
-[github.com/MarcoZorn](https://github.com/MarcoZorn) &nbsp;·&nbsp; m@zorn.it
-
-</sub></div>
+<sub>m@zorn.it</sub>
