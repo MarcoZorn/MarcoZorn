@@ -20,7 +20,7 @@
 <td width="50%" valign="top"><a href="https://github.com/MarcoZorn/parallax-arm"><img src="assets/parallax-arm.jpg" width="100%" alt="parallax-arm"></a><br><b><a href="https://github.com/MarcoZorn/parallax-arm">parallax-arm</a></b><br><sub>Printable 4-axis desk arm with a digital twin</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><a href="https://github.com/MarcoZorn/FerrumFS"><img src="assets/ferrumfs-now.svg" width="100%" alt="FerrumFS, building now: a copper coil on a desk with magnetic field lines through the wood, and the decoder recovering a file in the terminal"></a><br><b><a href="https://github.com/MarcoZorn/FerrumFS">FerrumFS</a></b><br><sub>A filesystem whose storage is a magnetic field. A coil writes, a magnetometer reads, through a wooden desk</sub></td>
+<td colspan="2" valign="top"><a href="https://github.com/MarcoZorn/FerrumFS"><img src="assets/ferrumfs-now.svg" width="100%" alt="FerrumFS, building now: a cutaway of the coil on a desk and the sensor pod underneath, field lines through the wood, and the decoder recovering a file in the terminal"></a><br><b><a href="https://github.com/MarcoZorn/FerrumFS">FerrumFS</a></b><br><sub>A filesystem whose storage is a magnetic field. A coil writes, a magnetometer reads, through a wooden desk</sub></td>
 </tr>
 </table>
 
