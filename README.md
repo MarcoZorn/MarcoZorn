@@ -17,10 +17,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/MarcoZorn/primordial"><img src="assets/primordial.jpg" width="100%" alt="primordial"></a><br><b><a href="https://github.com/MarcoZorn/primordial">primordial</a></b><br><sub>Open-ended evolution with no fitness function</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/MarcoZorn/deskkit"><img src="assets/deskkit.jpg" width="100%" alt="DeskKit"></a><br><b><a href="https://github.com/MarcoZorn/deskkit">DeskKit</a></b><br><sub>29 parametric OpenSCAD prints: Gridfinity, desk, tabletop RPG, home</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/MarcoZorn/parallax-arm"><img src="assets/parallax-arm.jpg" width="100%" alt="parallax-arm"></a><br><b><a href="https://github.com/MarcoZorn/parallax-arm">parallax-arm</a></b><br><sub>Printable 4-axis desk arm with a digital twin</sub></td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><a href="https://github.com/MarcoZorn/parallax-arm"><img src="assets/parallax-arm-now.jpg" width="100%" alt="parallax-arm, building now: the printed 4-axis arm with ghosted poses showing its reach"></a><br><b><a href="https://github.com/MarcoZorn/parallax-arm">parallax-arm</a></b> &nbsp;<sub>building now</sub><br><sub>A 4-axis desk arm on four SG90s, no soldering. No motor rides on the arm: the elbow servo sits on the turret and drives the forearm through a crank, with an ESP32 and a Three.js digital twin</sub></td>
+<td colspan="2" valign="top"><a href="https://github.com/MarcoZorn/FerrumFS"><img src="assets/ferrumfs-now.svg" width="100%" alt="FerrumFS, building now: a copper coil on a desk with magnetic field lines through the wood, and the decoder recovering a file in the terminal"></a><br><b><a href="https://github.com/MarcoZorn/FerrumFS">FerrumFS</a></b><br><sub>A filesystem whose storage is a magnetic field. A coil writes, a magnetometer reads, through a wooden desk</sub></td>
 </tr>
 </table>
 
